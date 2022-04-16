@@ -7,3 +7,5 @@
 
 
 ### Fixes
+
+- Fixed the severe lack of a refill when starting the Shriek escape and using no combat
