@@ -8,5 +8,5 @@
 
 ### Fixes
 
-- Fix missing display names when only some worlds have a custom item (such as Launch Fragments)
+- Fix missing item names when only some worlds have a custom item (such as Launch Fragments)
 - If a combat shrine is already completed, it will no longer show the hint for what completing it unlocks
