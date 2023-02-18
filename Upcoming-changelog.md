@@ -6,6 +6,7 @@
 - Motay now ~~annoys you even more~~ helps you out by explaining the door to Glades locked by Voice of the Forest
 - Motay's Regenerate tip will only show once per seed
 - Motay's hint for opening the Mouldwood Depths entrance and similar hints show again if you revisit the area
+- The Moki preset now disables quests
 - Unsafe can force Life Pact as progression now
 
 ### Fixes
