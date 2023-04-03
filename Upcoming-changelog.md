@@ -4,4 +4,6 @@
 
 ### Changes
 
+- seed generation tweaks
+
 ### Fixes
