@@ -16,7 +16,10 @@ The Seed Language has some capabilities the Header Language didn't support:
 
 # Changes
 
-- Multiworld placement tweaks
+- Removed some less used settings (you can still use them as custom snippets): Util Twillen, Vanilla Opher Upgrades, Bonus Opher Upgrades, Open Mode
+- Merge some settings together: Autoplants is now a part of No Cutscenes; Better Stomp, Fragment Overflow and Teleport Refills are now joined into Better Mechanics
+- Even more zone naming consistency following the discord poll
+- Experimental adjustments to Multiworld placement
 
 # Fixes
 
