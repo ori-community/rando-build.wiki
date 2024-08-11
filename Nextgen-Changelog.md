@@ -7,12 +7,12 @@ Plandos are now compiled by seedgen, which gives them access to the same feature
 
 The Seed Language has some capabilities the Header Language didn't support:
 
-- Basic math operations
-- Automatic custom uberState assignment
+- Basic math operations on values in any position with `+` / `-` / `*` / `/` operators
+- Automatic custom uberState assignment with `!state`
 - Create free messages, which don't interact with other messages and can be fully controlled in their lifetime, position, size etc.
 - Store values of all types in temporary variables
-- More intuitive evaluation of compile-time conditionals
-- Interpolating keybinds in messages works for randomizer-specific binds
+- More powerful compile-time evaluation, especially for compile-time randomness as used for relics
+- Interpolating keybinds in messages works for randomizer-specific binds (e.g. `[Binding1]`)
 
 # Changes
 
